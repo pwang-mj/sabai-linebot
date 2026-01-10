@@ -1,0 +1,8 @@
+{
+  "greeting": "你好！欢迎来到 Sabai Crypto 社区，我是您的加密货币教育助手。",
+  "newbie": "🚀 新手入门\n\n欢迎加入区块链的世界！以下是几个关键概念：\n\n1. 比特币（Bitcoin）：第一个去中心化数字货币\n2. 以太坊（Ethereum）：智能合约平台\n3. 钱包（Wallet）：存储和管理您的加密资产\n4. 私钥（Private Key）：访问您资产的唯一凭证，绝不分享！\n5. 公钥（Public Key）：用于接收资产的地址\n\n💡 建议：从小额开始学习，参与模拟交易，理解市场基本原理。",
+  "market": "📊 今日行情\n\n实时行情数据：\n- 比特币 (BTC)：获取最新价格 → CoinGecko API\n- 以太坊 (ETH)：获取最新价格 → CoinGecko API\n- 其他热门币种：点击菜单选择\n\n💼 交易建议：\n✓ 只投入您能承受的损失金额\n✓ 定期定额投资（DCA 策略）\n✓ 多元化配置资产\n✗ 避免过度杠杆交易",
+  "keywords": "🔍 关键词速查\n\nBTC = 比特币，第一个区块链数字货币\nETH = 以太坊，支持智能合约的区块链\nRWA = 实世资产上链，将现实资产数字化\nDeFi = 去中心化金融，无需中介的金融服务\nDApp = 去中心化应用，构建在区块链上的应用\nGas = 交易费用，以太坊网络的手续费单位\nSmart Contract = 智能合约，自动执行的代码\nWallet = 钱包，存储私钥和管理资产\nPrivate Key = 私钥，绝对保密的密钥\nPublic Key = 公钥，可以公开分享的地址\n\n❓ 有其他疑问？在菜单中继续提问！",
+  "risk": "⚠️ 风险与免责\n\n加密货币投资风险极高，包括但不限于：\n\n1️⃣ 市场波动性\n   价格可能大幅上下波动，甚至跌至零\n\n2️⃣ 技术风险\n   代码漏洞、钱包被攻击或丢失\n\n3️⃣ 政策风险\n   不同国家政策变化可能影响价值\n\n4️⃣ 流动性风险\n   某些币种难以快速变现\n\n5️⃣ 欺诈风险\n   诈骗项目、虚假承诺、Rug Pull\n\n📌 本助手仅提供教育信息，不构成投资建议。所有投资决策由您自行承担。",
+  "contact": "📞 联系社群\n\nSabai Crypto 社群：\n🌐 官网：https://www.sabai-crypto.com\n💬 Telegram：https://t.me/sabai_crypto\n🐦 Twitter：https://twitter.com/sabai_crypto\n📱 Line 官方帐号：@sabai_crypto\n\n常见问题（FAQ）：\n• 如何开始？从小额学习开始\n• 如何选择钱包？优先考虑安全性，然后便利性\n• 如何避免诈骗？验证官方渠道，永远不分享私钥\n• 行情查询？访问 CoinGecko 或 CoinMarketCap\n\n🤝 欢迎提问，一起学习成长！"
+}

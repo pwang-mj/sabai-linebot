@@ -1,0 +1,46 @@
+{
+  "menu_triggers": ["菜单", "menu", "help", "帮助", "เมนู", "ช่วย"],
+  "menu_options": [
+    {
+      "number": "1",
+      "label_zh": "新手入门",
+      "label_en": "Beginner",
+      "label_th": "เริ่มต้น",
+      "intent": "newbie"
+    },
+    {
+      "number": "2",
+      "label_zh": "今日行情",
+      "label_en": "Market",
+      "label_th": "ตลาด",
+      "intent": "market"
+    },
+    {
+      "number": "3",
+      "label_zh": "关键词速查",
+      "label_en": "Keywords",
+      "label_th": "คีย์เวิร์ด",
+      "intent": "keywords"
+    },
+    {
+      "number": "4",
+      "label_zh": "风险与免责",
+      "label_en": "Risk & Disclaimer",
+      "label_th": "ความเสี่ยง",
+      "intent": "risk"
+    },
+    {
+      "number": "5",
+      "label_zh": "联系社群",
+      "label_en": "Contact",
+      "label_th": "ติดต่อ",
+      "intent": "contact"
+    }
+  ],
+  "menu_title_zh": "选择主题",
+  "menu_title_en": "Select a Topic",
+  "menu_title_th": "เลือกหัวข้อ",
+  "menu_text_zh": "请输入数字 1-5 或点击下方按钮",
+  "menu_text_en": "Please enter 1-5 or click a button below",
+  "menu_text_th": "กรุณาป้อน 1-5 หรือคลิกปุ่มด้านล่าง"
+}

@@ -1,0 +1,36 @@
+🔧 菜单问题快速修复
+
+现在已添加详细日志。请按以下步骤操作：
+
+1️⃣ 重新启动 Bot（如果还在运行）:
+   source .venv/bin/activate
+   python3 -m uvicorn main:app --host 0.0.0.0 --port 8000
+
+2️⃣ 保持终端打开，在 LINE 输入 "菜单"
+
+3️⃣ 查看终端中的日志输出，查找：
+   - "[request-id] menu_show" - 菜单识别成功
+   - "[request-id] building buttons template..." - 模板生成开始
+   - "[request-id] reply sent status=" - 发送状态
+
+4️⃣ 根据日志信息：
+
+   如果看到 "menu_show" 但没有 "reply sent":
+   → 问题在 reply_message() 中
+   → 查看是否有 "ERROR" 或 "Exception" 的日志
+   
+   如果看到 "reply sent status=401":
+   → LINE_ACCESS_TOKEN 无效，需要更新 .env
+   
+   如果看到 "reply sent status=403":
+   → LINE_CHANNEL_SECRET 无效，需要更新 .env
+   
+   如果看到 "reply sent status=200":
+   → Bot 成功发送了菜单，问题可能在 LINE 应用端
+
+5️⃣ 如果完全没看到 "menu_show":
+   → 说明根本没有识别到菜单意图
+   → 运行：python3 test_menu.py
+   → 查看是否有错误
+
+请拍个截图或复制日志告诉我具体的错误信息！

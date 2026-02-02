@@ -17,12 +17,9 @@ logging.basicConfig(
 # Mock requests before importing main
 sys.modules['requests'] = Mock()
 
-from main import (
-    build_buttons_template,
-    route_to_intent,
-    analyze_message,
-    detect_lang
-)
+from app.handlers.menu import build_menu_response
+from app.handlers.intents import route_to_intent, analyze_message
+from app.utils import detect_lang
 
 def test_menu_flow():
     print("\n" + "=" * 70)
@@ -48,26 +45,26 @@ def test_menu_flow():
     print(f"   → intent={analyzed_intent}, reply_type={reply_type}")
     
     # Step 4: Build template
-    print(f"\n4️⃣  build_buttons_template('{lang}'):")
+    print(f"\n4️⃣  build_menu_response('{lang}'):")
     try:
-        template = build_buttons_template(lang, request_id)
-        print(f"   ✅ Template built successfully")
-        print(f"   - Type: {template['type']}")
-        print(f"   - AltText: {template['altText']}")
-        print(f"   - Template type: {template['template']['type']}")
-        print(f"   - Title: {template['template']['title']}")
-        print(f"   - Buttons: {len(template['template']['actions'])}")
+        messages = build_menu_response(lang, is_first_time=True, request_id=request_id)
+        print(f"   ✅ Menu built successfully")
+        print(f"   - Messages count: {len(messages)}")
+        for i, msg in enumerate(messages):
+            print(f"   [Message {i}] Type: {msg['type']}")
+            if msg['type'] == 'template':
+                 print(f"     - AltText: {msg['altText']}")
         
-        # Print full template as JSON for inspection
-        print(f"\n   Full template JSON:")
-        print(json.dumps(template, indent=2, ensure_ascii=False))
+        # Print full JSON for inspection
+        print(f"\n   Full JSON:")
+        print(json.dumps(messages, indent=2, ensure_ascii=False))
         
     except Exception as e:
         print(f"   ❌ ERROR: {type(e).__name__}: {str(e)}")
         import traceback
         traceback.print_exc()
         import pytest
-        pytest.fail(f"build_buttons_template raised {type(e).__name__}: {e}")
+        pytest.fail(f"build_menu_response raised {type(e).__name__}: {e}")
     
     print("\n" + "=" * 70)
     print("✅ MENU TEST PASSED")
@@ -75,5 +72,4 @@ def test_menu_flow():
     assert True
 
 if __name__ == "__main__":
-    success = test_menu_flow()
-    sys.exit(0 if success else 1)
+    test_menu_flow()

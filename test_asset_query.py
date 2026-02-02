@@ -13,9 +13,9 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
 
-from asset_analyzer import analyze
-from asset_intel import detect_symbol
-from template_router import _check_security_blacklist
+from app.services.asset_analyzer import analyze
+from app.services.asset_intel import detect_symbol
+from app.services.template_router import _check_security_blacklist
 
 logger = logging.getLogger(__name__)
 

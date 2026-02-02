@@ -1,46 +1,51 @@
 {
-  "menu_triggers": ["菜单", "menu", "help", "帮助", "เมนู", "ช่วย"],
+  "menu_triggers": [
+    "菜单",
+    "menu",
+    "help",
+    "帮助",
+    "เมนู",
+    "ช่วย"
+  ],
+  "menu_welcome_zh": "👋 **欢迎来到 Sabai Crypto AI**\n\n我是您的私人加密顾问。这里有您需要的一切：\n\n🔹 **查询币种**：输入 BTC, ETH, SOL 即可获取分析\n🔹 **新手指南**：从零开始学习区块链\n🔹 **风险预警**：实时识别市场风险\n\n👇 点击下方菜单或直接打字告诉我您的需求！",
+  "menu_welcome_en": "👋 **Welcome to Sabai Crypto AI**\n\nYour personal crypto advisor is here. I can help you:\n\n🔹 **Coin Analysis**: Type BTC, ETH, SOL for insights\n🔹 **Beginner Guide**: Learn crypto from scratch\n🔹 **Risk Radar**: Real-time risk alerts\n\n👇 Tap a menu button or just chat with me!",
+  "menu_welcome_th": "👋 **ยินดีต้อนรับสู่ Sabai Crypto AI**\n\nผู้ช่วยส่วนตัวของคุณอยู่ที่นี่แล้ว ฉันช่วยคุณได้:\n\n🔹 **วิเคราะห์เหรียญ**: พิมพ์ BTC, ETH, SOL เพื่อดูข้อมูล\n🔹 **คู่มือมือใหม่**: เรียนรู้คริปโตตั้งแต่เริ่มต้น\n🔹 **เรดาร์ความเสี่ยง**: แจ้งเตือนความเสี่ยงแบบเรียลไทม์\n\n👇 เลือกเมนูด้านล่างหรือพิมพ์คุยกับฉันได้เลย!",
   "menu_options": [
     {
       "number": "1",
-      "label_zh": "新手入门",
-      "label_en": "Beginner",
-      "label_th": "เริ่มต้น",
+      "label_zh": "📚 新手入门",
+      "label_th": "📚 เริ่มต้นมือใหม่",
       "intent": "newbie"
     },
     {
       "number": "2",
-      "label_zh": "今日行情",
-      "label_en": "Market",
-      "label_th": "ตลาด",
+      "label_zh": "📊 今日行情",
+      "label_th": "📊 ข้อมูลตลาด",
       "intent": "market"
     },
     {
       "number": "3",
-      "label_zh": "关键词速查",
-      "label_en": "Keywords",
-      "label_th": "คีย์เวิร์ด",
+      "label_zh": "🔍 关键词速查",
+      "label_th": "🔍 คำศัพท์เร็ว",
       "intent": "keywords"
     },
     {
       "number": "4",
-      "label_zh": "风险与免责",
-      "label_en": "Risk & Disclaimer",
-      "label_th": "ความเสี่ยง",
+      "label_zh": "⚠️ 风险与免责",
+      "label_th": "⚠️ ความเสี่ยง",
       "intent": "risk"
     },
     {
       "number": "5",
-      "label_zh": "联系社群",
-      "label_en": "Contact",
-      "label_th": "ติดต่อ",
+      "label_zh": "📞 联系社群",
+      "label_th": "📞 ติดต่อชุมชน",
       "intent": "contact"
     }
   ],
-  "menu_title_zh": "选择主题",
-  "menu_title_en": "Select a Topic",
-  "menu_title_th": "เลือกหัวข้อ",
-  "menu_text_zh": "请输入数字 1-5 或点击下方按钮",
-  "menu_text_en": "Please enter 1-5 or click a button below",
-  "menu_text_th": "กรุณาป้อน 1-5 หรือคลิกปุ่มด้านล่าง"
+  "menu_title_zh": "🎯 功能菜单",
+  "menu_title_th": "🎯 เมนูคุณสมบัติ",
+  "menu_text_zh": "选择一个主题，或直接输入币种符号 (如 BTC、ETH)",
+  "menu_text_th": "เลือกหัวข้อหรือพิมพ์สัญลักษณ์เหรียญ (เช่น BTC, ETH)",
+  "menu_tips_zh": "\n💡 快速提示：\n• 输入 BTC/ETH/SOL 等符号 → 查看币种分析\n• 输入任何问题或关键词 → 获取帮助\n• 输入菜单 → 随时查看此菜单",
+  "menu_tips_th": "\n💡 เคล็ดลับด่วน:\n• พิมพ์สัญลักษณ์ BTC/ETH/SOL → ดูการวิเคราะห์เหรียญ\n• พิมพ์คำถามหรือคำสำคัญ → ได้รับความช่วยเหลือ\n• พิมพ์ 'เมนู' → ดูเมนูนี้ได้ตลอดเวลา"
 }

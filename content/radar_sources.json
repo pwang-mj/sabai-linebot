@@ -1,0 +1,123 @@
+{
+  "sources": [
+    {
+      "name": "Binance Announcements",
+      "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&pageNo=1&pageSize=10",
+      "type": "json_binance",
+      "weight": 2.0,
+      "enabled": true
+    },
+    {
+      "name": "SlowMist Security (Medium RSS)",
+      "url": "https://medium.com/feed/@SlowMist",
+      "type": "rss",
+      "weight": 1.8,
+      "enabled": true
+    },
+    {
+      "name": "CoinTelegraph (Backup)",
+      "url": "https://cointelegraph.com/rss",
+      "type": "rss",
+      "weight": 0.5,
+      "enabled": true
+    }
+  ],
+  "keywords": {
+    "SECURITY": {
+      "weight": 10,
+      "words": [
+        "hack",
+        "hacked",
+        "exploit",
+        "exploited",
+        "attack",
+        "stolen",
+        "compromised",
+        "vulnerability",
+        "phishing",
+        "drainer",
+        "private key",
+        "rug pull",
+        "scam"
+      ]
+    },
+    "REGULATORY": {
+      "weight": 8,
+      "words": [
+        "sec",
+        "lawsuit",
+        "sue",
+        "banned",
+        "illegal",
+        "investigation",
+        "subpoena",
+        "arrested",
+        "charges",
+        "compliance",
+        "crackdown"
+      ]
+    },
+    "EXCHANGE": {
+      "weight": 9,
+      "words": [
+        "delist",
+        "delisting",
+        "suspend",
+        "halt",
+        "withdrawal",
+        "insolvent",
+        "bankruptcy",
+        "listing",
+        "will list",
+        "maintenance",
+        "removal"
+      ]
+    },
+    "PROJECT": {
+      "weight": 6,
+      "words": [
+        "unlock",
+        "token unlock",
+        "halt chain",
+        "outage",
+        "downtime",
+        "exploit patch",
+        "migration",
+        "upgrade",
+        "fork"
+      ]
+    },
+    "MARKET_HYPE": {
+      "weight": 4,
+      "words": [
+        "pump",
+        "dump",
+        "ath",
+        "crash",
+        "surge",
+        "plummet",
+        "rally",
+        "bull",
+        "bear",
+        "panic"
+      ]
+    }
+  },
+  "risk_thresholds": {
+    "RED": 8.0,
+    "YELLOW": 5.0
+  },
+  "known_major_coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "BNB",
+    "XRP",
+    "USDT",
+    "USDC",
+    "DOGE",
+    "ADA",
+    "TRX"
+  ],
+  "min_sources_checked": 1
+}
